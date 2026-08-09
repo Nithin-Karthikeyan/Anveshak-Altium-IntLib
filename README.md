@@ -21,13 +21,13 @@ To make components from **`2-Compiled Libraries`** available in your Altium work
 1. Open Altium Designer and locate the **Components** panel on the right.
 2. Click the top-right menu icon (three horizontal lines) and select **Libraries Preferences...**
 
-   ![Libraries Preferences Location](image_168cdb.png)
+   ![Libraries Preferences Location](/Images/Components.png)
 
 3. In the **Libraries Preferences** window, navigate to the **Installed** tab.
 4. At the bottom, click **Install...** and browse to the location where you cloned this repository.
 5. Update the **Library Path Relative To:** field at the bottom to point directly to your local `2-Compiled Libraries` folder path.
 
-   ![Installed Libraries Configuration](image_168a17.png)
+   ![Installed Libraries Configuration](/Images/LibrariesPreferences.png)
 
    > **Note:** Make sure to change the path to match your local clone directory (e.g., `C:\path\to\your\cloned-repo\2-Compiled Libraries`).
 
@@ -40,6 +40,6 @@ To place modular, pre-designed schematic blocks from **`5-Device Sheets`**:
 1. Open your Schematic Document (`.SchDoc`) in Altium.
 2. Go to the top menu and select **Place** $\rightarrow$ **Device Sheet Symbol**.
 
-   ![Place Device Sheet Symbol](image_1681d8.png)
+   ![Place Device Sheet Symbol](/Images/DeviceSheetSymbol.png)
 
 3. Browse to the **`5-Device Sheets`** directory in your cloned repository and select the desired sheet symbol.
